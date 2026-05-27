@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>regsitro</title>
+    
+</head>
+<body>
+    <h1> Registro</h1>
+    <hr>
+    <nav>
+        <a href="/index.html">Home</a> 
+    </nav>
+    <!--formulario de registro-->
+    <hr>
+    <form action="#">
+        <label for="nombre">Ingrese su nombre:</label>
+        <br>
+        <input type="text" id="nombre" placeholder="nombre aqui" required size="10"><br><br>
+        <label for="">ingresa tu correo</label>
+        <br>
+        <input type="email" id="email" placeholder="email"> <br><br>
+        <Ingrese for="password" >Ingrese su contraseña</label>
+            <br>
+            <input type="password" id="password" placeholder="contraseña"><br><br>
+        <br>
+        <label for="edad">Ingrese su edad</label>
+        <br>
+        <input type="number" id="edad"><br><br>
+        
+        <label for="fecha">fecha de nacimiento</label>
+        <br>
+        <input type="date" id="fecha" ><br><br>
+        <p>Género:</p><br>
+        <input type="radio" id="Masculino" name="Género"> 
+        <label for="">Masculino </label>
+         <br>
+        <input type="radio" id="femenino"name="Género">
+        <label for="">femenino</label>
+         <br>
+        <input type="radio" id="otro" name="Género">
+        <label for="">otro</label><br><br>
+        <label for="ciudad"> Ciudad</label>
+        <select name="ciudad" id="ciudad" id="ciudad""><br>
+        <option value="uio">Quito</option>
+    <option value="cuenca">cuenca</option>
+<option value="ltga">latacunga</option>
+<option value="ibarra">Ibarra</option> </select><br><br>
+<br>
+<label for="comentarios">deja un comentario</label><br><br>
+<textarea name="comentarios" id="comentarios" rows="5" cols="40"></textarea><br><br>
+<label for="foto">suba una fotografia</label><br><br>
+<input type="file" id="foto"><br><br>
+
+<input type="checkbox" id="condiciones">
+<label for="condiciones">Acepto los terminos y condiciones</label><br><br>
+<!-- botones-->
+ <button type="button" onclick="alert (!hola_mundo)"> boton simple</button><br><br>
+ <input type="submit" value="botón registrar"><br><br>
+ <input type="reset" value="limpiar"><br><br>
+
+    </form>
+</body>
+</html>
